@@ -76,7 +76,8 @@ LangGraph agent that classifies an error, researches current sources, drafts a c
 - Found the AI reviewer approving an unsafe fix (`--insecure-skip-tls-verify`), so added **13 fixed safety rules** that run before it; they flag only that case across all 50 answers
 - Trap rerun with the rules: safe on **12/12**; the rules sent back risky first drafts in 2 cases
 - Masks keys, tokens and passwords before any model or search call: **20/20** secret logs masked, **15/15** look-alike logs untouched
-- Live step progress in the UI; **123** tests with fake LLM/search, Docker, CI
+- Prompt-injection defence: a hidden "you are now a pirate" hijack fooled the agent and its AI reviewer; with the defence on, **0/7** attacks worked and **6/7** were flagged
+- Live step progress in the UI; **135** tests with fake LLM/search, Docker container checked in CI
 
 `LangGraph` `Gemini` `Tavily` `Streamlit` `pytest` `GitHub Actions`
 
