@@ -122,9 +122,9 @@
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/SwarangiK-21/Peheraav-YourWardrobeStyledByAI"><img src="assets/projects/peheraav.jpg" alt="Peheraav AI home screen" width="100%"></a>
+<a href="https://github.com/SwarangiK-21/Peheraav-AI"><img src="assets/projects/peheraav.jpg" alt="Peheraav AI home screen" width="100%"></a>
 
-#### 👗 [Peheraav AI](https://github.com/SwarangiK-21/Peheraav-YourWardrobeStyledByAI) · [Live app](https://peheraav-ai.eastasia.cloudapp.azure.com)
+#### 👗 [Peheraav AI](https://github.com/SwarangiK-21/Peheraav-AI) · [Live app](https://peheraav-ai.eastasia.cloudapp.azure.com)
 
 **A personal stylist that builds complete outfits only from clothes you already own.**
 
@@ -179,11 +179,11 @@ Built Tableau and Power BI dashboards for enterprise manufacturing clients and t
 
 | Project | Tool |
 |---|---|
-| [Stakeholder Insights & Performance Dashboard](https://github.com/SwarangiK-21/Stakeholder-Insights-and-Performance-Dashboard-Tableau-) | Tableau |
+| [Stakeholder Insights & Performance Dashboard](https://github.com/SwarangiK-21/Stakeholder-Insights-Tableau-Dashboard) | Tableau |
 | [Road Accident Analytics](https://github.com/SwarangiK-21/Road-Accident-Analysis) | Excel |
 | [Coffee Shop Sales EDA](https://github.com/SwarangiK-21/DSA-Mini-Project) | R · tidyverse |
 
-<sub>Coursework: [DSA (R)](https://github.com/SwarangiK-21/DSA) · [ML from scratch in R](https://github.com/SwarangiK-21/DSA-00-Assignment) · [AI Techniques](https://github.com/SwarangiK-21/AIT) · [Algorithms (C++)](https://github.com/SwarangiK-21/Advanced_Algorithmic_Techniques) · [Networks](https://github.com/SwarangiK-21/DCCN)</sub>
+<sub>Coursework: [Data science in R](https://github.com/SwarangiK-21/R-Data-Science-Coursework) · [ML from scratch in R](https://github.com/SwarangiK-21/DSA-00-Assignment) · [AI Techniques](https://github.com/SwarangiK-21/AIT) · [Algorithms (C++)](https://github.com/SwarangiK-21/Advanced_Algorithmic_Techniques) · [Networks](https://github.com/SwarangiK-21/DCCN)</sub>
 
 ---
 
