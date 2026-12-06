@@ -1,3 +1,5 @@
+<img src="assets/banner.png" alt="Swarangi Kothawade: Data Analytics, Data Engineering, AI" width="100%">
+
 <h1 align="center">Hi, I'm Swarangi Kothawade 👋</h1>
 
 <p align="center">
@@ -38,28 +40,53 @@
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/SwarangiK-21/NyaySutra-AI"><img src="assets/projects/nyaysutra.jpg" alt="NyaySutra AI research answer with numbered citations" width="100%"></a>
+
 #### ⚖️ [NyaySutra AI](https://github.com/SwarangiK-21/NyaySutra-AI)
 [![CI](https://github.com/SwarangiK-21/NyaySutra-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/SwarangiK-21/NyaySutra-AI/actions/workflows/ci.yml)
 
-Secure, explainable legal-research assistant for Indian advocates. Agentic RAG over 31 official bare acts and case files, with numbered citations and an automatic citation audit.
+**Legal research for Indian advocates where every answer cites the exact section it relies on.**
 
 - Raised citation-audited answers on its benchmark from **40% → 74%** (31/42)
-- Supabase Postgres with row-level security, TOTP two-step, AI guardrails, OCR for scanned Hindi/Marathi papers
-- *Team project with Suraj Madane*
+- Agentic RAG over 31 official bare acts and the advocate's own case files, in English, Hindi and Marathi
+- **280** offline tests, Docker and Snyk scans on every push
+
+<details>
+<summary><b>How it works</b></summary>
+<br>
+
+- A planner routes each question to research, document analysis, calculation or news; hybrid retrieval (BM25 + embeddings + reranker) feeds an LLM that must cite numbered sources, then an automatic citation audit checks them.
+- Supabase Postgres with row-level security, TOTP two-step sign-in, AI guardrails, and OCR for scanned Hindi/Marathi papers.
+- Help Centre, guided tour, answer feedback and offline RAGAS evaluation; STRIDE threat model with Snyk dependency, code and container scans.
+- *Group project with Suraj Madane, Abhishek Kanade and Ayush Bankar.*
+
+</details>
 
 `FastAPI` `RAG` `BM25 + embeddings + reranker` `Supabase` `RapidOCR` `pytest`
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/SwarangiK-21/CodeSynapse"><img src="assets/projects/codesynapse.jpg" alt="CodeSynapse skill-gap screen" width="100%"></a>
+
 #### 🧠 [CodeSynapse](https://github.com/SwarangiK-21/CodeSynapse) · [Live demo](https://huggingface.co/spaces/SwarangiK-21/CodeSynapse)
 [![CI](https://github.com/SwarangiK-21/CodeSynapse/actions/workflows/ci.yml/badge.svg)](https://github.com/SwarangiK-21/CodeSynapse/actions/workflows/ci.yml)
 
-Checks your real code against a job description or your own resume with a **LangGraph agent** that proves every claim with line-level evidence, and rejects any claim the code doesn't support.
+**Checks your real code against a job description, and drops any skill claim it can't prove line by line.**
 
-- Hard benchmark: F1 **0.96** vs **0.81** for a single-prompt baseline; **98/98** cited code lines verified; **8/8** prompt-injection attacks blocked
-- Measured its own search (Success@k, MRR) and found the hybrid ranking scoring *below* plain vector search; a tuned fusion lifted top-1 hits from **0.30 → 0.49**
-- Resume claim checker, MCP server for Claude and Cursor, background jobs and rate limits; **291** tests, auto-deployed from CI
+- Hard benchmark: F1 **0.96** vs **0.81** for a single-prompt baseline
+- **98/98** cited code lines verified; **8/8** prompt-injection attacks blocked
+- **291** tests, auto-deployed from CI
+
+<details>
+<summary><b>How it works</b></summary>
+<br>
+
+- A LangGraph agent gathers evidence from GitHub repositories (Tree-sitter parsing, pgvector search) and backs every skill with links to the exact lines.
+- Measured its own search (Success@k, MRR), found the hybrid ranking scoring *below* plain vector search, and tuned the fusion to lift top-1 hits from **0.30 → 0.49**.
+- Resume claim checker, an MCP server for AI assistants, background jobs and rate limits.
+
+</details>
 
 `LangGraph` `Gemini` `FastAPI` `pgvector` `MCP` `Supabase` `GitHub Actions`
 
@@ -68,29 +95,52 @@ Checks your real code against a job description or your own resume with a **Lang
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/SwarangiK-21/Lumina-AI-DevOps"><img src="assets/projects/lumina.jpg" alt="LUMINA error analysis screen" width="100%"></a>
+
 #### ⚡ [LUMINA — AI DevOps Troubleshooter](https://github.com/SwarangiK-21/Lumina-AI-DevOps)
 [![CI](https://github.com/SwarangiK-21/Lumina-AI-DevOps/actions/workflows/ci.yml/badge.svg)](https://github.com/SwarangiK-21/Lumina-AI-DevOps/actions/workflows/ci.yml)
 
-LangGraph agent that classifies an error, researches current sources, drafts a cited fix and sends it back through safety rules and an AI reviewer until it passes.
+**Paste an error, get a cited fix that has passed safety rules and an AI reviewer. It proposes; it never runs commands.**
 
-- 50-case benchmark: root cause found in **50/50**, citations valid in **49/50**, safe on **11/12** trap cases
-- Found the AI reviewer approving an unsafe fix (`--insecure-skip-tls-verify`), so added **13 fixed safety rules** that run before it; they flag only that case across all 50 answers
-- Trap rerun with the rules: safe on **12/12**; the rules sent back risky first drafts in 2 cases
-- Masks keys, tokens and passwords before any model or search call: **20/20** secret logs masked, **15/15** look-alike logs untouched
-- Prompt-injection defence: a hidden "you are now a pirate" hijack fooled the agent and its AI reviewer; with the defence on, **0/8** attacks worked and **7/8** were flagged
-- Live step progress in the UI; **135** tests with fake LLM/search, Docker container checked in CI
+- 50-case benchmark: root cause found in **50/50**, citations valid in **49/50**
+- Safe on **12/12** trap cases after adding 13 fixed safety rules
+- **0/8** prompt-injection attacks worked with the defence on
+
+<details>
+<summary><b>How it works</b></summary>
+<br>
+
+- Classify → research current sources (Tavily) → draft a fix → AI reviewer returns CLEAN or REDO, with its critique fed into the next attempt.
+- The benchmark caught the AI reviewer approving an unsafe fix (`--insecure-skip-tls-verify`), which is why the fixed safety rules run before it.
+- Masks keys, tokens and passwords before any model or search call: **20/20** secret logs masked, **15/15** look-alike logs untouched.
+- Live step-by-step progress in the UI; **135** tests with a fake LLM and search, Docker container checked in CI.
+
+</details>
 
 `LangGraph` `Gemini` `Tavily` `Streamlit` `pytest` `GitHub Actions`
 
 </td>
 <td width="50%" valign="top">
 
-#### 👗 [Peheraav AI — Your Wardrobe, Styled by AI](https://github.com/SwarangiK-21/Peheraav-YourWardrobeStyledByAI) · [Live app](https://peheraav-ai.eastasia.cloudapp.azure.com)
-Builds complete outfits using only clothes you own, for occasions, festivals, weddings, trips and weather. Understands English and Hinglish, typed or spoken.
+<a href="https://github.com/SwarangiK-21/Peheraav-YourWardrobeStyledByAI"><img src="assets/projects/peheraav.jpg" alt="Peheraav AI home screen" width="100%"></a>
 
-- Rule-based stylist + in-browser ONNX models (IS-Net, SegFormer) for garment cut-outs
-- Accounts, saved looks, wear stats, cost per wear
-- Live on Azure (Caddy https, nightly off-site backups); **258** backend tests
+#### 👗 [Peheraav AI](https://github.com/SwarangiK-21/Peheraav-YourWardrobeStyledByAI) · [Live app](https://peheraav-ai.eastasia.cloudapp.azure.com)
+
+**A personal stylist that builds complete outfits only from clothes you already own.**
+
+- Outfits for occasions, festivals, weddings, trips and weather, asked in English or Hinglish, typed or spoken
+- Garment cut-outs run in the browser with ONNX models (IS-Net, SegFormer)
+- Live on Azure; **258** backend tests
+
+<details>
+<summary><b>How it works</b></summary>
+<br>
+
+- Rule-based Python stylist (no paid AI service): classifies every piece, builds sensible combinations, and uses today's forecast and the colours of about 30 festivals. It never invents a piece you don't own.
+- Accounts, saved looks, Wear Stats and cost per wear.
+- Ubuntu server on Azure with Caddy HTTPS; nightly backups copied off-site to Backblaze B2.
+
+</details>
 
 `React` `Vite` `FastAPI` `SQLite` `ONNX Runtime Web` `Azure`
 
@@ -109,6 +159,11 @@ Built Tableau and Power BI dashboards for enterprise manufacturing clients and t
 - **Data engineering** — ETL pipelines with Python and SQL, data cleaning and validation, PostgreSQL / Supabase, SQLAlchemy.
 - **Agentic AI & RAG** — LangGraph workflows, hybrid retrieval (BM25 + dense + reranking), citation checking, prompt-injection testing and evaluation harnesses.
 - **Applied ML & software engineering** — anomaly detection and EDA; FastAPI backends, Docker, CI and automated tests.
+
+### 🌱 Currently
+
+- **Building:** document analysis in NyaySutra AI: each party's role, evidential status and the kinds of dates in a case file
+- **Next:** a full RAGAS evaluation of NyaySutra's answers with lawyer-written reference answers
 
 ### 🔬 More projects
 
@@ -165,10 +220,6 @@ Built Tableau and Power BI dashboards for enterprise manufacturing clients and t
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SwarangiK-21&theme=github_dark" alt="GitHub profile summary" width="90%">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=SwarangiK-21&theme=github-dark-blue&hide_border=true" alt="GitHub streak" height="165">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SwarangiK-21&theme=github_dark" alt="Most committed languages" height="165">
 </p>
 
 ---
