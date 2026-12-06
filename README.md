@@ -5,35 +5,30 @@
 </p>
 
 <p align="center">
-  🎓 B.Tech CSE (AI & Data Science), Pimpri Chinchwad University, Pune · 2023–2027 · CGPA 8.3<br>
+  <img src="https://img.shields.io/badge/🟢_Open_to-Data_Analyst_·_Data_Engineer_·_AI%2FML_roles-2EA043?style=flat-square" alt="Open to Data Analyst, Data Engineer and AI/ML roles">
+  <img src="https://img.shields.io/badge/Graduating-2027-1F6FEB?style=flat-square" alt="Graduating 2027">
+  <img src="https://img.shields.io/badge/Location-Pune,_India-6E7681?style=flat-square" alt="Pune, India">
+</p>
+
+<p align="center">
+  🎓 B.Tech CSE (AI & Data Science), Pimpri Chinchwad University, Pune · 2023–2027<br>
   💼 Former Data Analyst Intern, Krios Info Solutions (May–Nov 2026)
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/swarangikothawade/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:swarangikothawade@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:swarangikothawade@gmail.com?subject=Opportunity%20for%20Swarangi%20Kothawade"><img src="https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://swarangik-21.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 </p>
 
----
-
-### 💼 Experience
-
-**Data Analyst Intern** · Krios Info Solutions Pvt. Ltd., Pune · *May 2026 – Nov 2026*
-
-- Designed and built Tableau and Power BI dashboards for enterprise manufacturing clients, turning operational and business data into KPI views for decision-makers.
-- Handled solution design for client engagements: gathered requirements from client teams and translated them into dashboard designs, data models and reporting workflows, working with internal cross-functional teams.
-- Built Python and SQL pipelines for data cleaning, transformation and validation behind these reports.
-- Automated recurring reporting workflows to reduce manual effort.
-
----
-
-### 🧭 What I work on
-
-- **Data analytics & BI** — SQL, Python and Power BI / Tableau / Excel dashboards that answer specific business questions.
-- **Data engineering** — ETL pipelines with Python and SQL, data cleaning and validation, PostgreSQL / Supabase, SQLAlchemy.
-- **Agentic AI & RAG** — LangGraph workflows, hybrid retrieval (BM25 + dense + reranking), citation checking, prompt-injection testing and evaluation harnesses.
-- **Applied ML & software engineering** — anomaly detection and EDA; FastAPI backends, Docker, CI and automated tests.
+<table align="center">
+  <tr align="center">
+    <td width="25%"><h3>800+</h3><sub>automated tests across<br>4 flagship projects</sub></td>
+    <td width="25%"><h3>F1 0.96</h3><sub>CodeSynapse agent vs 0.81<br>single-prompt baseline</sub></td>
+    <td width="25%"><h3>40% → 74%</h3><sub>citation-audited answers<br>in NyaySutra AI</sub></td>
+    <td width="25%"><h3>8.3 CGPA</h3><sub>B.Tech AI & DS<br>graduating 2027</sub></td>
+  </tr>
+</table>
 
 ---
 
@@ -44,6 +39,8 @@
 <td width="50%" valign="top">
 
 #### ⚖️ [NyaySutra AI](https://github.com/SwarangiK-21/NyaySutra-AI)
+[![CI](https://github.com/SwarangiK-21/NyaySutra-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/SwarangiK-21/NyaySutra-AI/actions/workflows/ci.yml)
+
 Secure, explainable legal-research assistant for Indian advocates. Agentic RAG over 31 official bare acts and case files, with numbered citations and an automatic citation audit.
 
 - Raised citation-audited answers on its benchmark from **40% → 74%** (31/42)
@@ -56,6 +53,8 @@ Secure, explainable legal-research assistant for Indian advocates. Agentic RAG o
 <td width="50%" valign="top">
 
 #### 🧠 [CodeSynapse](https://github.com/SwarangiK-21/CodeSynapse) · [Live demo](https://huggingface.co/spaces/SwarangiK-21/CodeSynapse)
+[![CI](https://github.com/SwarangiK-21/CodeSynapse/actions/workflows/ci.yml/badge.svg)](https://github.com/SwarangiK-21/CodeSynapse/actions/workflows/ci.yml)
+
 Checks your real code against a job description or your own resume with a **LangGraph agent** that proves every claim with line-level evidence, and rejects any claim the code doesn't support.
 
 - Hard benchmark: F1 **0.96** vs **0.81** for a single-prompt baseline; **98/98** cited code lines verified; **8/8** prompt-injection attacks blocked
@@ -70,6 +69,8 @@ Checks your real code against a job description or your own resume with a **Lang
 <td width="50%" valign="top">
 
 #### ⚡ [LUMINA — AI DevOps Troubleshooter](https://github.com/SwarangiK-21/Lumina-AI-DevOps)
+[![CI](https://github.com/SwarangiK-21/Lumina-AI-DevOps/actions/workflows/ci.yml/badge.svg)](https://github.com/SwarangiK-21/Lumina-AI-DevOps/actions/workflows/ci.yml)
+
 LangGraph agent that classifies an error, researches current sources, drafts a cited fix and sends it back through safety rules and an AI reviewer until it passes.
 
 - 50-case benchmark: root cause found in **50/50**, citations valid in **49/50**, safe on **11/12** trap cases
@@ -96,6 +97,18 @@ Builds complete outfits using only clothes you own, for occasions, festivals, we
 </td>
 </tr>
 </table>
+
+### 💼 Experience
+
+**Data Analyst Intern** · Krios Info Solutions Pvt. Ltd., Pune · *May 2026 – Nov 2026*<br>
+Built Tableau and Power BI dashboards for enterprise manufacturing clients and the Python/SQL pipelines that clean and validate their data; turned client requirements into dashboard designs and data models, and automated recurring reports.
+
+### 🧭 What I work on
+
+- **Data analytics & BI** — SQL, Python and Power BI / Tableau / Excel dashboards that answer specific business questions.
+- **Data engineering** — ETL pipelines with Python and SQL, data cleaning and validation, PostgreSQL / Supabase, SQLAlchemy.
+- **Agentic AI & RAG** — LangGraph workflows, hybrid retrieval (BM25 + dense + reranking), citation checking, prompt-injection testing and evaluation harnesses.
+- **Applied ML & software engineering** — anomaly detection and EDA; FastAPI backends, Docker, CI and automated tests.
 
 ### 🔬 More projects
 
